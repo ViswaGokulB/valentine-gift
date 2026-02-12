@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Lovers+Quarrel&display=swap');
+
+.valentine-container {
+  position: relative; /* Ensure the container is the positioning context */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  min-height: 95dvh; /* Use dynamic viewport height for mobile */
+  padding: clamp(1rem, 4vw, 2rem);
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%);
+  /* font-family: 'Lovers Quarrel', cursive; */
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* .valentine-container img {
+  max-width: 90%;
+  width: 100%;
+  height: auto;
+  max-height: clamp(150px, 40vw, 250px);
+  margin-bottom: clamp(1rem, 4vw, 2rem);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+} */
+
+.bears-with-hearts{
+  height: 300px;
+}
+
+.text-container {
+  color: #c2185b;
+  font-size: clamp(1.8rem, 6vw, 3.5rem);
+  margin: clamp(1rem, 3vw, 2rem) 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  line-height: 1.2;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+/* .buttons-container {
+  display: flex;
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  flex-wrap: wrap;
+  position: relative;
+  margin-top: clamp(1rem, 3vw, 2rem);
+  box-sizing: border-box;
+} */
+/* 
+.yes-button, .no-button {
+  color: white;
+  border: none;
+  padding: clamp(0.75rem, 2vw, 1rem) clamp(1.5rem, 3vw, 2rem) !important;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  font-weight: 700;
+  margin: clamp(0.25rem, 1vw, 0.5rem);
+  cursor: pointer;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  min-height: 48px;
+  min-width: 120px;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+} */
+
+.yes-button {
+  background-color: #4CAF50 !important;
+  position: relative;
+  z-index: 10;
+  border-color: #4CAF50 !important;
+}
+
+.yes-button:hover {
+  background-color: #45a049 !important;
+  border-color: #45a049 !important;
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.yes-button:active {
+  transform: translateY(0);
+}
+/* 
+.no-button {
+  background-color: #f44336 !important;
+  position: absolute;
+  border-color: #f44336 !important;
+} */
+/* 
+.no-button:hover {
+  background-color: #da190b !important;
+  border-color: #da190b !important;
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+} */
+
+/* .no-button:active {
+  transform: translateY(0);
+} */
+
+/* Tablet (768px and below) */
+@media (max-width: 768px) {
+.bears-with-hearts{
+  height: 200px;
+}
+  
+  /* .yes-button, .no-button {
+    min-height: 48px;
+    min-width: 100px;
+  } */
+  
+  .no-button {
+    position: absolute;
+  }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+.bears-with-hearts{
+  height: 200px;
+}
+
+}
+
